@@ -1,0 +1,5 @@
+# install.packages("shiny")
+# install.packages("sf")
+# install.packages("leaflet")
+# install.packages("DBI")
+# install.packages("RSQLite")

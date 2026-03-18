@@ -1,0 +1,32 @@
+name: bdmi-r
+channels:
+  - conda-forge
+dependencies:
+  - arrow-cpp
+  - gdal
+  - geos
+  - geotiff
+  - proj
+  - r-abind
+  - r-arrow
+  - r-base=4.3
+  - r-corrplot
+  - r-data.table
+  - r-dosnow
+  - r-dplyr
+  - r-foreach
+  - r-ggplot2
+  - r-ggpubr
+  - r-ggrepel
+  - r-gplots
+  - r-mice
+  - r-openxlsx
+  - r-patchwork
+  - r-plotly
+  - r-readxl
+  - r-sf
+  - r-stringr
+  - r-terra
+  - r-tidyr
+  - r-tidyverse
+  - udunits2

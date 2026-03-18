@@ -1,0 +1,44 @@
+"Category","Group","Material","Unit","GWP.kg.CO2.eq..unit."
+"Structural steel and bar","Reinforcing bar","Deformed rebar","kg",0.438
+"Structural steel and bar","Reinforcing bar","High tensile deformed rebar","kg",0.438
+"Structural steel and bar","Structural steel","Hot-rolled steel sections","kg",0.429
+"Structural steel and bar","Structural steel","H-beam","kg",0.429
+"Structural steel and bar","Structural steel","Angle","kg",0.429
+"Structural steel and bar","Deckplate","Deckplate","kg",36.9
+"Structural steel and bar","Wire rod","Wire rod","kg",1.43
+"Concrete Material","Fine aggregate","Fine aggregate (general)","kg",0.00221
+"Concrete Material","Coarse aggregate","Coarse aggregate (general)","kg",0.00646
+"Concrete Material","Coarse aggregate","Recycled coarse aggregate","kg",0.0149
+"Concrete Material","Cement","Cement (general)","kg",0.944
+"Concrete Material","Cement","Blast furnace slag cement","kg",0.208
+"Concrete Material","Mortar","Mortar for plastering","kg",0.209
+"Concrete Material","Ready Mixed Concrete","Lightweight foam concrete","m3",237
+"Concrete Material","Ready Mixed Concrete","Concrete Strength, 18MPa","m3",237
+"Concrete Material","Ready Mixed Concrete","Concrete Strength, 21MPa","m3",237
+"Concrete Material","Ready Mixed Concrete","Concrete Strength, 24MPa","m3",241
+"Concrete Material","Ready Mixed Concrete","Concrete Strength, 27MPa","m3",254
+"Concrete Material","Ready Mixed Concrete","Concrete Strength, 30MPa","m3",295
+"Concrete Material","Ready Mixed Concrete","Lintel","m3",304
+"Brick and Block","Brick","Clay brick","kg",39.8
+"Brick and Block","Brick","Concrete brick","kg",12.3
+"Brick and Block","Block","Concrete block","kg",12.3
+"Insulation","Insulation","Expanded polystyrene","m3",1.96
+"Insulation","Insulation","Extruded Polystyrene","m3",389
+"Insulation","Insulation","Glass wool","kg",0.19
+"Insulation","Insulation","Mineral wool","kg",52.6
+"Insulation","Insulation","Urethane insulation","kg",2.4
+"Insulation","Insulation","Phenolic foam","m3",118
+"others","Paint","Water type","kg",1.19
+"others","Paint","Paint thinner","kg",1.82
+"others","Paint","Acryl type","kg",0.912
+"others","Paint","Alkydenamel type","kg",0.226
+"others","Paint","Epoxy type","kg",3.54
+"others","Paint","Urethan type","kg",388
+"others","Paint","Oil type","kg",78.7
+"others","Tile","Ceramic tile","kg",35.3
+"others","Tile","Porcelain tile","kg",35.3
+"others","Glass","Strengthened glass","kg",1.05
+"others","Glass","Double layer glass","kg",0.789
+"others","Glass","Plate glass","kg",0.789
+"others","Interior board","Plywood","m3",819
+"others","Interior board","Gypsum board","kg",21.5

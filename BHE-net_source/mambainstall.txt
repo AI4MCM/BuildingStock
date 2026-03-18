@@ -1,0 +1,7 @@
+#!/bin/sh
+micromamba install torchvision  GDAL pandas numpy=1.26 Pillow scipy scikit-learn tqdm albumentations matplotlib  pytorch -c pytorch -c apple -c conda-forge
+pip install torchsummary opencv_python pytorch_toolbelt 
+
+
+micromamba install pytorch torchvision pytorch-cuda=12.1 GDAL pandas numpy=1.26 Pillow scipy scikit-learn tqdm albumentations matplotlib -c pytorch -c nvidia
+
