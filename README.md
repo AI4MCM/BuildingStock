@@ -54,9 +54,3 @@ Each regional GeoPackage contains `fid`, `geom` (EPSG:5179 `MULTIPOLYGON`), and 
 | `build_MI_category_total_models.R` | Fits the category-total material-intensity regression models from construction quantity records |
 | `check_mixed_use.R` | Verification script replaying mixed-use/other category-model expressions |
 | `plot_province.py` | Provincial 300 m gridded map generator for residential material stock or embodied carbon from the released GeoPackages |
-
-## Contact
-
-- **Corresponding author:** Jooyoung Park
-- **Affiliation:** Institute of Civil and Environmental Engineering, Seoul National University, Seoul, Republic of Korea
-- **Email:** jy_park@snu.ac.kr
