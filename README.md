@@ -1,6 +1,6 @@
 # Building-level residential material stock and embodied carbon dataset for South Korea
 
-Code repository accompanying **Seo et al., "Building-level residential material stock and embodied carbon dataset for South Korea"** (*Scientific Data*, 2026; dataset v4.5.8, EPSG:5179, 2023 resident population basis).
+Code repository accompanying **Seo et al., "Building-level residential material stock and embodied carbon dataset for South Korea"** (*Scientific Data*, 2026).
 
 ## Paper overview
 
