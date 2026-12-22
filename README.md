@@ -2,21 +2,18 @@
 
 Code repository accompanying **Seo et al., "Building-level residential material stock and embodied carbon dataset for South Korea"** (*Scientific Data*, 2026).
 
-## Paper overview
+This study corrects omission and mixed-use attribution errors in official South Korean building registries at the individual building level and constructs a nationwide residential material stock (concrete- and steel-related) and cradle-to-gate (A1–A3) embodied carbon dataset. 
+ 
+- **Manuscript DOI:** <https://doi.org/10.1038/s41597-026-08664-4>
+ 
 
-This study corrects omission and mixed-use attribution errors in official South Korean building registries at the individual building level and constructs a nationwide residential material stock (concrete- and steel-related) and cradle-to-gate (A1–A3) embodied carbon dataset. Screening 10,686,243 building footprints across 17 provinces and 229 municipalities identifies 7,412,002 buildings containing residential floor space. Missing heights and floor areas are gap-filled using deep learning-based height estimation from Sentinel-1/2 imagery (BHE-Net) combined with statistical models, and residential portions of mixed-use buildings are isolated from floor-level usage records. The resulting inventory comprises 2.022 billion m² of above-ground residential GFA, 4,253.4 Mt of material stock (82.9 t per capita), and 531.6 MtCO₂eq of embodied carbon (10.4 tCO₂eq per capita), increasing residential GFA by 27.3%, material stock by 28.2%, and embodied carbon by 27.8% relative to the registry-only baseline.
+## Public dataset
 
-- **Journal:** *Scientific Data* (2026)
-- **Paper DOI:** <https://doi.org/10.1038/s41597-026-08664-4>
-- **Citation:** Seo, B., Park, S., Lim, H., Moon, E.-J., Cai, B., Zheng, X., Wang, S. & Park, J. Building-level residential material stock and embodied carbon dataset for South Korea. *Scientific Data* (2026). <https://doi.org/10.1038/s41597-026-08664-4>
-
-## Public dataset (Zenodo)
-
-The released dataset is archived on Zenodo under Creative Commons Attribution 4.0 International (CC BY 4.0):
+The released dataset is archived on Zenodo. 
 
 - **Dataset DOI:** <https://doi.org/10.5281/zenodo.19059274>
-- **Files (20 total):**
-  - 17 regional GeoPackages (`<Province>_residential_stock_EC_v4_5_8.gpkg`, EPSG:5179 `MULTIPOLYGON`, 10,686,243 building footprints nationwide; 7,412,002 with positive residential material stock)
+- **Files:**
+  - Regional GeoPackages (`<Province>_residential_stock_EC_v4_5_8.gpkg`, EPSG:5179 `MULTIPOLYGON`, 10,686,243 building footprints nationwide; 7,412,002 with positive residential material stock)
   - `national_300m_residential_stock_EC_v4_5_8.tif` (two-band 300 m national raster of residential material stock and A1–A3 embodied carbon)
   - `provincial_summary_17.csv` (province-level totals and per-capita indicators across all 17 first-level administrative divisions)
   - `EPD_GWP_factors.csv` (Korean cradle-to-gate A1–A3 emission factors)
@@ -40,7 +37,6 @@ Each regional GeoPackage contains `fid`, `geom` (EPSG:5179 `MULTIPOLYGON`), and 
 | `EC_GF_Concrete_Resid` | Residential concrete-related product-stage (A1–A3) embodied carbon | kg CO₂eq (REAL) |
 | `EC_GF_Steel_Resid` | Residential steel-related product-stage (A1–A3) embodied carbon | kg CO₂eq (REAL) |
 
-> **Note on public-release masking:** Model calibration, validation metrics, and aggregate statistics in the accompanying manuscript are based on the full internal analysis dataset. In the publicly released GeoPackages, restricted and security-sensitive data are excluded.
 
 ## Repository structure
 
