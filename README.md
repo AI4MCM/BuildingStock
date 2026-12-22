@@ -55,24 +55,6 @@ Each regional GeoPackage contains `fid`, `geom` (EPSG:5179 `MULTIPOLYGON`), and 
 | `check_mixed_use.R` | Verification script replaying mixed-use/other category-model expressions |
 | `plot_province.py` | Provincial 300 m gridded map generator for residential material stock or embodied carbon from the released GeoPackages |
 
-## Software environment
-
-- **R:** v4.3.3 (`sf` 1.0-19, `terra` 1.8-5, `ranger` 0.18.0, `data.table`, `dplyr`, `arrow`, `exactextractr`, `readxl`, `openxlsx`)
-- **Python:** v3.12+ compatible (`numpy`, `pandas`, `geopandas`, `pyogrio`, `matplotlib`; PyTorch + `rasterio` for `BHE-Net/` satellite inference)
-
-## Usage
-
-Render provincial 300 m stock or embodied-carbon maps from the released Zenodo GeoPackages:
-
-```sh
-python plot_province.py ../03_zenodo_v458 --out ../maps
-python plot_province.py ../03_zenodo_v458 --region Sejong --variable carbon --out ../maps
-```
-
-## Funding
-
-This research was supported by the National Research Foundation of Korea (RS-2023-00261884).
-
 ## Contact
 
 - **Corresponding author:** Jooyoung Park
